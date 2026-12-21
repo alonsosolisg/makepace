@@ -35,15 +35,15 @@
     "@openai/codex": "0.164.0"
   },
   "devDependencies": {
-    "electron": "45.0.0",
-    "electron-builder": "26.15.3",
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
     "typescript": "~5.9.3",
-    "tsx": "^4.20.6",
-    "esbuild": "^0.25.12",
-    "@types/node": "^22.19.0",
-    "eslint": "^10.13.0",
-    "typescript-eslint": "^8.46.4",
-    "prettier": "^3.6.2"
+    "tsx": "^4.23.16",
+    "esbuild": "^0.28.2",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "typescript-eslint": "^8.76.0",
+    "prettier": "^3.10.3"
   },
   "build": {
     "appId": "app.makepace.desktop",
